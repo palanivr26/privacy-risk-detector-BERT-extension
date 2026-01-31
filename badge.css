@@ -1,0 +1,37 @@
+/* Floating badge for BERT Interceptor */
+#bert-active-badge {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  background-color: #0ea5a1;
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 99999999;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#bert-active-badge:hover {
+  background-color: #0891b2;
+  transform: scale(1.05);
+}
+
+/* Modal fade animation */
+#bert-interceptor-modal {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

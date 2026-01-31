@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "BERT Privacy Risk Interceptor",
+  "version": "1.0",
+  "description": "Intercepts Play Store app installations and analyzes privacy policies using BERT backend.",
+  "icons": {
+    "48": "icon48.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://play.google.com/store/apps/details*"],
+      "js": ["contentScript.js"],
+      "css": ["badge.css"]
+    }
+  ],
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://play.google.com/*",
+    "http://127.0.0.1:8000/*"
+  ]
+}
